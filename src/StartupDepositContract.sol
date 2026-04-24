@@ -61,7 +61,6 @@ contract StartupDepositContract {
     /**
      * @dev Withdraw tokens from the contract
      * @param token The address of the token to withdraw
-     * @notice Only the manager can call this function
      */
     function withdrawToken(address token) external {
         require(!tokenToWithdrawer[token][msg.sender], StartupDepositContract_AlreadyWithdrawn());
